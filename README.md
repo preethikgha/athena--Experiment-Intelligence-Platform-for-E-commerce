@@ -41,10 +41,9 @@ This project evaluates two competing recommendation strategies on 1.4 million hi
 ## Statistical Framework
 
 - Deterministic MD5 hash assignment — same user always gets same variant, no mid-experiment flipping
-- Two-sample Welch t-test per metric
+- Two-sample t-test per metric
 - Bonferroni correction across 3 simultaneous metrics — adjusted alpha = 0.0167
 - Sample Ratio Mismatch detection via chi-squared test on observed vs expected split
-- Cohen's d effect size reported alongside p-values
 
 ---
 
